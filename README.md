@@ -52,6 +52,7 @@ I’m constantly learning, exploring new technologies, and improving my skills t
 #### Databases:
 ![MySQL](https://img.shields.io/badge/-MySQL-5fbfe2?style=for-the-badge&logo=mysql&labelColor=0D1117&logoColor=white)&nbsp;
 ![SQL](https://img.shields.io/badge/-SQL-5fbfe2?style=for-the-badge&logo=sqlite&labelColor=0D1117&logoColor=white)&nbsp;
+![Oracle](https://img.shields.io/badge/Oracle-5fbfe2?logo=oraacle&labelColor=0D1117&logoColor=white&style=for-the-badge)&nbsp;
 ![Supabase](https://img.shields.io/badge/Supabase-5fbfe2?logo=supabase&labelColor=0D1117&logoColor=white&style=for-the-badge)&nbsp;
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5fbfe2?logo=postgresql&labelColor=0D1117&logoColor=white&style=for-the-badge)&nbsp;
 ![Firebase](https://img.shields.io/badge/Firebase-5fbfe2?logo=firebase&labelColor=0D1117&logoColor=white&style=for-the-badge)&nbsp;
