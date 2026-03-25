@@ -66,6 +66,6 @@ I’m constantly learning, exploring new technologies, and improving my skills t
 <img src="https://github-readme-stats.vercel.app/api?username=nickfranca&show_icons=true&theme=transparent&title_color=5fbfe2&text_color=434d58&icon_color=5fbfe2&border_color=e4e2e2&bg_color=00000000&hide_border=true&border_radius=8&card_width=450&card_height=200"/>
  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nickfranca&layout=compact&theme=radical&title_color=5fbfe2&text_color=434d58&icon_color=ff5733&border_color=e4e2e2&bg_color=00000000&hide_border=true&locale=pt-br&card_width=350&card_height=200">
 </div>
----
+
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=57d1fd&height=120&section=footer"/>
