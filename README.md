@@ -64,7 +64,8 @@ I’m constantly learning, exploring new technologies, and improving my skills t
 [![GitHub Streak](https://streak-stats.demolab.com?user=nickfranca&theme=dark&hide_border=true&border_radius=8&background=30708E&fire=5fbfe2&stroke=5fbfe2&currStreakNum=5fbfe2&sideNums=5fbfe2&currStreakLabel=5fbfe2&sideLabels=5fbfe2&dates=5fbfe2&ring=5fbfe2)](https://git.io/streak-stats)
 
 <img src="https://github-readme-stats.vercel.app/api?username=nickfranca&show_icons=true&theme=transparent&title_color=5fbfe2&text_color=434d58&icon_color=5fbfe2&border_color=e4e2e2&bg_color=00000000&hide_border=true&border_radius=8&card_width=450&card_height=200"/>
-
+ <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nickfranca&layout=compact&theme=radical&title_color=5fbfe2&text_color=434d58&icon_color=ff5733&border_color=e4e2e2&bg_color=00000000&hide_border=true&locale=pt-br&card_width=350&card_height=200">
+</div>
 ---
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=57d1fd&height=120&section=footer"/>
