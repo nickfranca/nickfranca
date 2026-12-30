@@ -6,16 +6,7 @@
 
 # About Me
 
-💻 Full-Stack Developer @ **Unimed Palmas (TO, BR)**  
-🚀 Passionate about solving problems with code 
-📊 Experience in Software Development and Projects
-
-I’m a proactive developer with experience in PHP, TypeScript, C#, Python, JavaScript, MySQL, CSS, and Java.
-I work with frameworks such as Laravel, Docker, React (Vite), React Native, Next.js and Node.js.
-I’ve also worked with FastAPI, MongoDB, Firebase, Supabase, Postgres, KNIME, Data Analytics, AI and Machine Learning, Computer Networks, Software Project Management (including Project Analyst and Project Management Practices), Systems Security, Software Testing, DevOps, and Agile Methodologies (Scrum).
-I have a strong professional interest in Artificial Intelligence, Machine Learning, and Security Systems, and I am dedicated to applying these technologies to deliver innovative, secure, and efficient solutions.
-
-I’m constantly learning, exploring new technologies, and improving my skills to build scalable, efficient, and secure solutions.
+💻 Software Engineer @ **Unimed Palmas (TO, BR)**  
 
 ---
 
