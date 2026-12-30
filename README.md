@@ -7,10 +7,6 @@
 
 ### 💻 Software Engineer
 
----
-
-### Contact
-
 <a href="mailto:nicolefranca.dev@gmail.com">
     <img src="https://img.shields.io/badge/-Gmail-5fbfe2?style=for-the-badge&logo=gmail&logoColor=white">
 </a>
