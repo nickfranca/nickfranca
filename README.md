@@ -5,7 +5,7 @@
 <div align="center" />
 
 
-💻 Software Engineer @ **Unimed Palmas (TO, BR)**  
+### 💻 Software Engineer
 
 ---
 
